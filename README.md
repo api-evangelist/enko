@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Enko operates a learning platform offering science and technology explainer content. The site provides learning paths, subject overviews, core concepts, and how‑to guides across AI, physics, biology, and other disciplines. Its mission is to illuminate complex topics with rigor and clarity, delivering well‑researched, discipline‑spanning insights for curious readers seeking deep understanding.
+Enko operates an educational platform offering science and technology explainers through its ENKO Learning Lab, providing structured learning paths, subject overviews, core concepts, and detailed articles. The site aims to deliver clear, evidence‑based deep dives across disciplines, empowering self‑directed study and fostering critical understanding of complex topics.
 
-**Areas:** Education · Science · Technology · Learning · Explainers
+**Areas:** Education · Learning · Science · Technology · Knowledge
 
 ## Enko on APIs.io
 
